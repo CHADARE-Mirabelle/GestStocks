@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produits - StockIA</title>
+<link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./fontawesome-free-6.7.2-web/fontawesome-free-6.7.2-web/css/all.min.css">
+
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="index.html">
+                <i class="fas fa-warehouse me-2"></i>GestStocks
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="produit.html">Produits</a></li>
+                    <li class="nav-item"><a class="nav-link" href="stock.html">Stocks</a></li>
+
+                    <li class="nav-item"><a class="nav-link" href="commande.html">Commandes</a></li>
+                     <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+
+                    <li class="nav-item"><a class="nav-link" href="connexion.html">Connexion</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-5 px-md-5"> 
+
+    <h1 class="mb-4 text-center">Nos Produits</h1>
+
+    <!--  PRODUITS  -->
+    <div class="row g-4">
+
+        <!-- Produit Quincaillerie -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Vis M6x20 Premium</h5>
+                    <p class="card-text">Prix : 550 FCFA / pièce</p>
+                    <button class="btn btn-warning w-100" data-bs-toggle="modal" data-bs-target="#addCartModal">
+                        <i class="fas fa-plus me-2"></i>Ajouter au panier
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Vis M8x30 Galvanisée</h5>
+                    <p class="card-text">Prix : 780 FCFA / pièce</p>
+                    <button class="btn btn-warning w-100" data-bs-toggle="modal" data-bs-target="#addCartModal">
+                        <i class="fas fa-plus me-2"></i>Ajouter au panier
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Pince multiprise 250mm</h5>
+                    <p class="card-text">Prix : 12 500 FCFA</p>
+                    <button class="btn btn-warning w-100" data-bs-toggle="modal" data-bs-target="#addCartModal">
+                        <i class="fas fa-plus me-2"></i>Ajouter au panier
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Produit Portable -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Smartphone XYZ</h5>
+                    <p class="card-text">Prix : 150 000 FCFA</p>
+                    <button class="btn btn-warning w-100" data-bs-toggle="modal" data-bs-target="#addCartModal">
+                        <i class="fas fa-plus me-2"></i>Ajouter au panier
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Smartphone ABC</h5>
+                    <p class="card-text">Prix : 120 000 FCFA</p>
+                    <button class="btn btn-warning w-100" data-bs-toggle="modal" data-bs-target="#addCartModal">
+                        <i class="fas fa-plus me-2"></i>Ajouter au panier
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Nouveau produit Quincaillerie -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Écrou M6</h5>
+                    <p class="card-text">Prix : 300 FCFA / pièce</p>
+                    <button class="btn btn-warning w-100" data-bs-toggle="modal" data-bs-target="#addCartModal">
+                        <i class="fas fa-plus me-2"></i>Ajouter au panier
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="text-center mt-4">
+   <a href="dashboard_prod.html" 
+      class="btn btn-warning">
+      Consulter mon tableau
+   </a>
+</div>
+</div>
+
+ 
+
+<!-- =======MODAL AJOUT PANIER ==== -->
+<div class="modal fade" id="addCartModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Ajout au panier</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body text-center">
+        <p>Le produit a été ajouté à votre panier.</p>
+        <i class="fas fa-check-circle fa-3x text-success"></i>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">OK</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+ <!-- FOOTER -->
+    <footer class="text-white py-5 bg-danger" >
+    <div class="container">
+        <div class="row g-4 align-items-start">
+
+            <!-- Logo & Description -->
+            <div class="col-lg-4 col-md-6">
+                <div class="d-flex align-items-center mb-3">
+                    <i class="fas fa-warehouse text-warning fs-3 me-3"></i>
+                    <h4 class="fw-bold mb-0">StockIA Pro</h4>
+                </div>
+                <p class="text-light mb-0">
+                    Gestion intelligente des stocks par IA. 
+                    <strong>Prévision ruptures 95% précise.</strong> 
+                    Optimisez vos inventaires.
+                </p>
+            </div>
+
+            <!-- Produits -->
+            <div class="col-lg-2 col-md-6">
+                <h6 class="fw-bold text-warning mb-3">Produits</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-box me-2"></i>Gestion Stocks</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-brain me-2"></i>Prévision IA</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-truck me-2"></i>Commandes Auto</a></li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div class="col-lg-2 col-md-6">
+                <h6 class="fw-bold text-warning mb-3">Services</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-chart-line me-2"></i>Rapports IA</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-users me-2"></i>Multi-Rôles</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-file-export me-2"></i>Exports FCFA</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-headset me-2"></i>Support 24/7</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <h6 class="fw-bold text-warning mb-3">Réseaux sociaux</h6>
+                <div class="d-flex gap-4 fs-3">
+                    <a href="#" class="text-white">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="text-success">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="#" class="text-primary">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="text-info">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Bas du footer -->
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-2 mb-md-0">
+                <i class="fas fa-coins text-warning me-2"></i>
+                <strong>Tous prix en FCFA - Factures TVA incluses</strong>
+            </div>
+
+            <div class="col-md-6 text-md-end small">
+                &copy; 2026 StockIA Pro — Tous droits réservés.
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

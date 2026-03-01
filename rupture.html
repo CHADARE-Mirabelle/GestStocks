@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StockMaster Pro - Ruptures de stock</title>
+    <link rel="stylesheet" href="./fontawesome-free-6.7.2-web/fontawesome-free-6.7.2-web/css/all.min.css">
+ <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
+<body>
+  <div class="d-flex">
+    <!-- Sidebar -->
+    <nav class="bg-dark text-white p-3 vh-100" style="width:250px;">
+      <h4><i class="fas fa-robot me-2"></i>Dashboard Rupture</h4>
+      <ul class="nav flex-column mt-4">
+        <li class="nav-item"><a class="nav-link text-white" href="dashboard_admin.html"><i class="fas fa-tachometer-alt me-2"></i>Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="produit.html"><i class="fas fa-boxes me-2"></i>Produits</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="prevision.html"><i class="fas fa-chart-line me-2"></i>Prévisions IA</a></li>
+        <li class="nav-item"><a class="nav-link active text-white" href="rupture.html"><i class="fas fa-exclamation-triangle me-2"></i>Ruptures</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="commande.html"><i class="fas fa-shopping-cart me-2"></i>Commandes</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="fournis.html"><i class="fas fa-truck me-2"></i>Fournisseurs</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="rapport.html"><i class="fas fa-chart-pie me-2"></i>Rapports</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="param.html"><i class="fas fa-cog me-2"></i>Paramètres</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="flex-grow-1 p-4">
+      <!-- Top Navbar -->
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3>Produits en rupture</h3>
+        <div class="d-flex align-items-center">
+          <i class="fas fa-bell fa-lg me-3 position-relative">
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">4</span>
+          </i>
+          <i class="fas fa-envelope fa-lg me-3 position-relative">
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">2</span>
+          </i>
+          <div class="dropdown">
+            <button class="btn btn-light dropdown-toggle" type="button" data-bs-toggle="dropdown">
+               <i class="fas fa-user-tie"></i>
+
+            </button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="profil.html">Profil</a></li>
+              <li><a class="dropdown-item" href="param.html">Paramètres</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="index.html">Déconnexion</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Alertes IA -->
+      <div class="alert alert-danger d-flex align-items-center" role="alert">
+        <i class="fas fa-exclamation-circle me-2"></i>
+        7 produits sont actuellement en rupture ou à risque élevé !
+      </div>
+
+      <!-- Filtres -->
+      <div class="card mb-4">
+        <div class="card-body">
+          <div class="row g-3">
+            <div class="col-md-3">
+              <select class="form-select">
+                <option>Tous les produits</option>
+                <option>Smartphones</option>
+                <option>PC</option>
+                <option>Accessoires</option>
+                <option>Périphériques</option>
+              </select>
+            </div>
+            <div class="col-md-3">
+              <select class="form-select">
+                <option>Tous les fournisseurs</option>
+                <option>Apple</option>
+                <option>Samsung</option>
+                <option>ASUS</option>
+              </select>
+            </div>
+            <div class="col-md-3">
+              <select class="form-select">
+                <option>Risque</option>
+                <option>Élevé</option>
+                <option>Moyen</option>
+                <option>Faible</option>
+              </select>
+            </div>
+            <div class="col-md-3">
+              <div class="input-group">
+                <input type="text" class="form-control" placeholder="Rechercher...">
+                <button class="btn btn-outline-primary" type="button"><i class="fas fa-search"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tableau des ruptures -->
+      <div class="card">
+        <div class="card-header">
+          <strong>Liste des produits en rupture</strong>
+        </div>
+        <div class="card-body table-responsive">
+          <table class="table table-hover">
+            <thead>
+              <tr>
+                <th>Produit</th>
+                <th>Fournisseur</th>
+                <th>Stock actuel</th>
+                <th>Prévision 7 jours</th>
+                <th>Risque</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>iPhone 15</td>
+                <td>Apple Distribution</td>
+                <td>0</td>
+                <td>90</td>
+                <td><span class="badge bg-danger">Élevé</span></td>
+                <td>
+                  <a href="commande.html"><button class="btn btn-sm btn-outline-primary"><i class="fas fa-shopping-cart me-1"></i>Commander</button>
+</a>
+                </td>
+              </tr>
+              <tr>
+                <td>PC Portable ASUS</td>
+                <td>Gbodjè</td>
+                <td>3</td>
+                <td>40</td>
+                <td><span class="badge bg-danger">Élevé</span></td>
+                <td>
+                  <a href="commande.html"><button class="btn btn-sm btn-outline-primary"><i class="fas fa-shopping-cart me-1"></i>Commander</button>
+</a>
+                </td>
+              </tr>
+              <tr>
+                <td>Galaxy S23</td>
+                <td>Samsung Electronics</td>
+                <td>15</td>
+                <td>150</td>
+                <td><span class="badge bg-warning">Moyen</span></td>
+                <td>
+                   <a href="commande.html"><button class="btn btn-sm btn-outline-primary"><i class="fas fa-shopping-cart me-1"></i>Commander</button>
+</a>
+                </td>
+              </tr>
+              <tr>
+                <td>SSD 1TB</td>
+                <td>Western Digital</td>
+                <td>20</td>
+                <td>100</td>
+                <td><span class="badge bg-warning">Moyen</span></td>
+                <td>
+                   <a href="commande.html"><button class="btn btn-sm btn-outline-primary"><i class="fas fa-shopping-cart me-1"></i>Commander</button>
+</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS -->
+   <script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+</body>
+</html>

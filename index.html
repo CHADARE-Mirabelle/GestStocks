@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StockIA Pro - Gestion Stocks & Prévision IA</title>
+  <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="./fontawesome-free-6.7.2-web/fontawesome-free-6.7.2-web/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-danger sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="#"><i class="fas fa-warehouse me-2"></i>GestStocks</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="produit.html">Produits</a></li>
+          <li class="nav-item"><a class="nav-link" href="stock.html">Stocks</a></li>
+          <li class="nav-item"><a class="nav-link" href="commande.html">Commandes</a></li>
+            <li class="nav-item"><a class="nav-link" href="service.html">Services</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="connexion.html">Connexion</a></li>
+                  <li class="nav-item"><a class="nav-link " href="client.html">Clients</a></li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 text-center text-lg-start mb-4 mb-lg-0">
+          <h1 class="display-4 fw-bold mb-3">StockIA</h1>
+          <p class="lead mb-4">Gestion des stocks optimisée avec prévision des ruptures. Évitez les pénuries et réduisez vos coûts.</p>
+          <div class="d-flex gap-3 flex-wrap justify-content-center justify-content-lg-start">
+            <a href="connexion.html" class="btn btn-danger btn-lg"><i class="fas fa-sync-alt me-2"></i>Commencer</a>
+            <a href="produit.html" class="btn btn-outline-dark btn-lg"><i class="fas fa-plus-circle me-2"></i>Nouveau Produit</a>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center">
+          <img src="./fichiers/premium_photo.avif" alt="Hero Image" class="img-fluid rounded shadow w-100">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- À propos -->
+  <section class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">À Propos de GestStocks</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <i class="fas fa-bullseye fa-2x mb-3 text-danger"></i>
+              <h5 class="fw-bold mb-2">Notre Mission</h5>
+              <p>Éliminer 100% des ruptures de stock grâce à l'intelligence artificielle.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <i class="fas fa-chart-line fa-2x mb-3 text-danger"></i>
+              <h5 class="fw-bold mb-2">Notre Vision</h5>
+              <p>Devenir la référence africaine de la prévision des stocks par IA d'ici 2027.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <i class="fas fa-handshake fa-2x mb-3 text-danger"></i>
+              <h5 class="fw-bold mb-2">Nos Valeurs</h5>
+              <p>Précision IA, simplicité d'usage, tarifs FCFA abordables, support local 24/7.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fonctionnalités Complètes -->
+  <section class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">Fonctionnalités Complètes</h2>
+      <div class="row g-4">
+        <!-- Carte 1 -->
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <i class="fas fa-brain fa-2x mb-3 text-danger"></i>
+              <h5 class="fw-bold mb-2">Prévision IA</h5>
+              <p>Anticipe ruptures avec Prophet/LSTM - 95% précision</p>
+            </div>
+          </div>
+        </div>
+        <!-- Carte 2 -->
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <i class="fas fa-box-open fa-2x mb-3 text-danger"></i>
+              <h5 class="fw-bold mb-2">Gestion Produits</h5>
+              <p>CRUD complet + QR codes + multi-entrepôts</p>
+            </div>
+          </div>
+        </div>
+        <!-- Carte 3 -->
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <i class="fas fa-truck fa-2x mb-3 text-danger"></i>
+              <h5 class="fw-bold mb-2">Commandes Auto</h5>
+              <p>Génère bons commande + fournisseurs intégrés</p>
+            </div>
+          </div>
+        </div>
+        <!-- Carte 4 -->
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <i class="fas fa-receipt fa-2x mb-3 text-danger"></i>
+              <h5 class="fw-bold mb-2">Rapports Automatisés</h5>
+              <p>Analyse quotidienne des ventes et des stocks avec export PDF/Excel</p>
+            </div>
+          </div>
+        </div>
+        <!-- Carte 5 -->
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <i class="fas fa-mobile-alt fa-2x mb-3 text-danger"></i>
+              <h5 class="fw-bold mb-2">Stocks efficaces</h5>
+              <p>Suivi en temps réel et alertes sur smartphone pour vos stocks</p>
+            </div>
+          </div>
+        </div>
+        <!-- Carte 6 -->
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <i class="fas fa-users fa-2x mb-3 text-danger"></i>
+              <h5 class="fw-bold mb-2">Multi-Utilisateurs</h5>
+              <p>Gestion des rôles et permissions pour vos équipes en toute sécurité</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Témoignages -->
+  <section class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">Témoignages Clients</h2>
+      <div id="carouselTestimonials" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="d-flex flex-column align-items-center">
+              <img src="./fichiers/FB_IMG_17189942438298602.jpg" class="rounded-circle mb-3 img-fluid w-25" alt="Alice B.">
+              <p class="fs-5 fst-italic">« Depuis StockIA, zéro rupture ! L'IA m'a fait économiser 2M FCFA en 3 mois. »</p>
+              <p class="fw-bold text-danger">Alice B. Supermarché Cotonou</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="d-flex flex-column align-items-center">
+              <img src="./fichiers/FB_IMG_17203049593977033.jpg" class="rounded-circle mb-3 img-fluid w-25" alt="Marie K.">
+              <p class="fs-5 fst-italic">« Alertes IA précises à 95%. Plus de stress commandes urgentes. »</p>
+              <p class="fw-bold text-danger">Marie K. Grossiste Porto-Novo</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="d-flex flex-column align-items-center">
+              <img src="./fichiers/FB_IMG_17238946383067627.jpg" class="rounded-circle mb-3 img-fluid w-25" alt="Pauline A.">
+              <p class="fs-5 fst-italic">« Dashboard abordable. Rotation stock passée de 60% à 89%. »</p>
+              <p class="fw-bold text-danger">Pauline A. Directrice</p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselTestimonials" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon bg-danger rounded-circle p-2"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselTestimonials" data-bs-slide="next">
+          <span class="carousel-control-next-icon bg-danger rounded-circle p-2"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+    <footer class="text-white py-5 bg-danger" >
+    <div class="container">
+        <div class="row g-4 align-items-start">
+
+            <!-- Logo & Description -->
+            <div class="col-lg-4 col-md-6">
+                <div class="d-flex align-items-center mb-3">
+                    <i class="fas fa-warehouse text-warning fs-3 me-3"></i>
+                    <h4 class="fw-bold mb-0">StockIA Pro</h4>
+                </div>
+                <p class="text-light mb-0">
+                    Gestion intelligente des stocks par IA. 
+                    <strong>Prévision ruptures 95% précise.</strong> 
+                    Optimisez vos inventaires.
+                </p>
+            </div>
+
+            <!-- Produits -->
+            <div class="col-lg-2 col-md-6">
+                <h6 class="fw-bold text-warning mb-3">Produits</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-box me-2"></i>Gestion Stocks</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-brain me-2"></i>Prévision IA</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-truck me-2"></i>Commandes Auto</a></li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div class="col-lg-2 col-md-6">
+                <h6 class="fw-bold text-warning mb-3">Services</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-chart-line me-2"></i>Rapports IA</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-users me-2"></i>Multi-Rôles</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-file-export me-2"></i>Exports FCFA</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-headset me-2"></i>Support 24/7</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <h6 class="fw-bold text-warning mb-3">Réseaux sociaux</h6>
+                <div class="d-flex gap-4 fs-3">
+                    <a href="#" class="text-white">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="text-success">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="#" class="text-primary">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="text-info">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Bas du footer -->
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-2 mb-md-0">
+                <i class="fas fa-coins text-warning me-2"></i>
+                <strong>Tous prix en FCFA - Factures TVA incluses</strong>
+            </div>
+
+            <div class="col-md-6 text-md-end small">
+                &copy; 2026 StockIA Pro — Tous droits réservés.
+            </div>
+        </div>
+    </div>
+</footer>
+
+  <!-- Bootstrap JS -->
+  <script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+</body>
+</html>

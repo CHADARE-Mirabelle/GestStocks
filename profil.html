@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil - GestStocks</title>
+  <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./fontawesome-free-6.7.2-web/fontawesome-free-6.7.2-web/css/all.min.css">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-danger sticky-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="#"><i class="fas fa-warehouse me-2"></i>GestStocks</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Produits</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Stocks</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Commandes</a></li>
+          <li class="nav-item"><a class="nav-link active" href="#">Profil</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Section Profil -->
+  <section class="py-5 flex-grow-1">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 col-xl-6">
+          <div class="card shadow-sm">
+            <div class="card-body p-4">
+
+              <!-- Header Profil -->
+              <div class="text-center mb-4">
+                <div class="mb-3 fs-1 text-danger">
+                  <i class="fas fa-user-tie"></i>
+                </div>
+                <h2 class="fw-bold mb-1">Mon Profil</h2>
+                <p class="text-muted">Gérez vos informations personnelles et paramètres de gestion de stock.</p>
+                <span class="badge bg-danger mb-2"><i class="fas fa-boxes me-1"></i>Gestionnaire de Stocks</span>
+              </div>
+
+              <!-- Formulaire -->
+              <form id="profileForm">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="fullname" class="form-label fw-semibold">Nom complet</label>
+                    <input type="text" class="form-control" id="fullname" value="Manager GestStocks">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email" class="form-label fw-semibold">Adresse e-mail</label>
+                    <input type="email" class="form-control" id="email" value="manager@geststocks.com">
+                  </div>
+                  <div class="col-12">
+                    <label for="phone" class="form-label fw-semibold">Téléphone</label>
+                    <input type="tel" class="form-control" id="phone" value="+229 97 12 34 56">
+                  </div>
+                  <div class="col-12">
+                    <label for="company" class="form-label fw-semibold">Entreprise / Magasin</label>
+                    <input type="text" class="form-control" id="company" value="StockManager SARL - Cotonou">
+                  </div>
+                  <div class="col-12">
+                    <label for="address" class="form-label fw-semibold">Adresse complète</label>
+                    <input type="text" class="form-control" id="address" value="Rue des Stocks, Cotonou">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="role" class="form-label fw-semibold">Rôle</label>
+                    <select class="form-select" id="role">
+                      <option selected>Gestionnaire Principal</option>
+                      <option>Assistant Stock</option>
+                      <option>Responsable Achats</option>
+                      <option>Admin Système</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="warehouse" class="form-label fw-semibold">Entrepôt assigné</label>
+                    <select class="form-select" id="warehouse">
+                      <option selected>Entrepôt Principal</option>
+                      <option>Entrepôt Secours</option>
+                      <option>Zone de Transit</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="password" class="form-label fw-semibold">Nouveau mot de passe</label>
+                    <input type="password" class="form-control" id="password" placeholder="Laissez vide pour conserver">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="confirmPassword" class="form-label fw-semibold">Confirmer mot de passe</label>
+                    <input type="password" class="form-control" id="confirmPassword" placeholder="Confirmez le mot de passe">
+                  </div>
+                </div>
+
+                <!-- Boutons -->
+                <div class="mt-4 d-flex flex-wrap justify-content-between gap-2">
+                  <button type="button" class="btn btn-outline-primary rounded-pill" onclick="modifierProfil()">
+                    <i class="fas fa-pencil-alt me-1"></i>Modifier le profil
+                  </button>
+                  <div class="d-flex gap-2">
+                    <button type="reset" class="btn btn-outline-secondary rounded-pill">
+                      <i class="fas fa-times me-1"></i>Annuler
+                    </button>
+                    <button type="submit" class="btn btn-danger rounded-pill">
+                      <i class="fas fa-save me-1"></i>Enregistrer
+                    </button>
+                  </div>
+                </div>
+              </form>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+    <!-- FOOTER -->
+    <footer class="text-white py-5 bg-danger" >
+    <div class="container">
+        <div class="row g-4 align-items-start">
+
+            <!-- Logo & Description -->
+            <div class="col-lg-4 col-md-6">
+                <div class="d-flex align-items-center mb-3">
+                    <i class="fas fa-warehouse text-warning fs-3 me-3"></i>
+                    <h4 class="fw-bold mb-0">StockIA Pro</h4>
+                </div>
+                <p class="text-light mb-0">
+                    Gestion intelligente des stocks par IA. 
+                    <strong>Prévision ruptures 95% précise.</strong> 
+                    Optimisez vos inventaires.
+                </p>
+            </div>
+
+            <!-- Produits -->
+            <div class="col-lg-2 col-md-6">
+                <h6 class="fw-bold text-warning mb-3">Produits</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-box me-2"></i>Gestion Stocks</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-brain me-2"></i>Prévision IA</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-truck me-2"></i>Commandes Auto</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-mobile-alt me-2"></i>App Mobile</a></li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div class="col-lg-2 col-md-6">
+                <h6 class="fw-bold text-warning mb-3">Services</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-chart-line me-2"></i>Rapports IA</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-users me-2"></i>Multi-Rôles</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-file-export me-2"></i>Exports FCFA</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-headset me-2"></i>Support 24/7</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <h6 class="fw-bold text-warning mb-3">Réseaux sociaux</h6>
+                <div class="d-flex gap-4 fs-3">
+                    <a href="#" class="text-white">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="text-success">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="#" class="text-primary">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="text-info">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Bas du footer -->
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-2 mb-md-0">
+                <i class="fas fa-coins text-warning me-2"></i>
+                <strong>Tous prix en FCFA - Factures TVA incluses</strong>
+            </div>
+
+            <div class="col-md-6 text-md-end small">
+                &copy; 2026 StockIA Pro — Tous droits réservés.
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+  <!-- Scripts -->
+   <script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+ 
+
+</body>
+</html>

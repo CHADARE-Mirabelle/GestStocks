@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StockMaster Pro - Paiement</title>
+   <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./fontawesome-free-6.7.2-web/fontawesome-free-6.7.2-web/css/all.min.css">
+</head>
+<body>
+
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-danger sticky-top shadow">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">
+            <i class="fas fa-warehouse me-2"></i>GestStocks
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="produit.html">Produits</a></li>
+                <li class="nav-item"><a class="nav-link" href="stock.html">Stocks</a></li>
+                <li class="nav-item"><a class="nav-link" href="commande.html">Commandes</a></li>
+                <li class="nav-item"><a class="nav-link " href="service.html">Services</a></li>
+                         <li class="nav-item"><a class="nav-link active " href="paiement.html">Paiement</a></li>
+                     <li class="nav-item"><a class="nav-link " href="contact.html">Contact</a></li>
+
+                <li class="nav-item"><a class="nav-link active " href="connexion.html">Connexion</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<div class="d-flex justify-content-center align-items-center" style="min-height: 100vh;">
+    <div class="col-lg-6">
+        <div class="card shadow-sm">
+            <div class="card-header bg-danger text-white fw-bold">
+                Détails du paiement
+            </div>
+            <div class="card-body">
+                <form action="" method="post">
+
+                    <!-- Informations client -->
+                    <div class="mb-3">
+                        <label class="form-label">Nom complet</label>
+                        <input type="text" class="form-control" name="nom" placeholder="Jules HOUNSA" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" name="email" placeholder="jean@exemple.com" required>
+                    </div>
+
+                    <!-- Adresse -->
+                    <div class="mb-3">
+                        <label class="form-label">Adresse de facturation</label>
+                        <textarea class="form-control" name="adresse" rows="2" placeholder="Adresse complète" required></textarea>
+                    </div>
+
+                    <!-- Mode de paiement -->
+                    <div class="mb-3">
+                        <label class="form-label">Mode de paiement</label>
+                        <select class="form-select" name="paiement" required>
+                            <option value="">Choisir...</option>
+                            <option value="carte">Carte bancaire</option>
+                            <option value="mobilemoney">Mobile Money</option>
+                            <option value="virement">Virement bancaire</option>
+                            <option value="especes">Espèces</option>
+                        </select>
+                    </div>
+
+                    <!-- Montant à payer -->
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Montant à payer (FCFA)</label>
+                        <input type="number" class="form-control fw-bold text-success" name="montant" placeholder="Entrez le montant" required>
+                    </div>
+
+                    <!-- Boutons -->
+                    <div class="d-flex justify-content-between">
+                        <a href="bon.html" class="btn btn-outline-secondary">
+                            Retour au bon de commande
+                        </a>
+                        <button type="submit" class="btn btn-success" onclick="alert('Confirmation réussie')">
+                            Confirmer le paiement
+                        </button>
+
+                         <a href="facture.html"> <button type="submit" class="btn btn-success" >
+                            Facture
+                        </button></a>
+                    </div>
+                  
+                </form>
+                 
+            </div>
+            
+        </div>
+    </div>
+    
+</div>
+
+ <!-- FOOTER -->
+    <footer class="text-white py-5 bg-danger" >
+    <div class="container">
+        <div class="row g-4 align-items-start">
+
+            <!-- Logo & Description -->
+            <div class="col-lg-4 col-md-6">
+                <div class="d-flex align-items-center mb-3">
+                    <i class="fas fa-warehouse text-warning fs-3 me-3"></i>
+                    <h4 class="fw-bold mb-0">StockIA Pro</h4>
+                </div>
+                <p class="text-light mb-0">
+                    Gestion intelligente des stocks par IA. 
+                    <strong>Prévision ruptures 95% précise.</strong> 
+                    Optimisez vos inventaires.
+                </p>
+            </div>
+
+            <!-- Produits -->
+            <div class="col-lg-2 col-md-6">
+                <h6 class="fw-bold text-warning mb-3">Produits</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-box me-2"></i>Gestion Stocks</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-brain me-2"></i>Prévision IA</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-truck me-2"></i>Commandes Auto</a></li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div class="col-lg-2 col-md-6">
+                <h6 class="fw-bold text-warning mb-3">Services</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-chart-line me-2"></i>Rapports IA</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-users me-2"></i>Multi-Rôles</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-file-export me-2"></i>Exports FCFA</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-headset me-2"></i>Support 24/7</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <h6 class="fw-bold text-warning mb-3">Réseaux sociaux</h6>
+                <div class="d-flex gap-4 fs-3">
+                    <a href="#" class="text-white">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="text-success">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="#" class="text-primary">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="text-info">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Bas du footer -->
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-2 mb-md-0">
+                <i class="fas fa-coins text-warning me-2"></i>
+                <strong>Tous prix en FCFA - Factures TVA incluses</strong>
+            </div>
+
+            <div class="col-md-6 text-md-end small">
+                &copy; 2026 StockIA Pro — Tous droits réservés.
+            </div>
+        </div>
+    </div>
+</footer>
+
+  <!-- Bootstrap JS -->
+  <script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+</body>
+</html>

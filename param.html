@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stock Paramètres</title>
+  <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./fontawesome-free-6.7.2-web/fontawesome-free-6.7.2-web/css/all.min.css">
+</head>
+
+<body>
+
+<div class="d-flex">
+
+<!-- SIDEBAR -->
+<div class="bg-dark text-white p-3 vh-100" style="width:250px;">
+<h4 class="mb-4"><i class="fas fa-robot me-2"></i>Stocks paramètre</h4>
+
+<ul class="nav nav-pills flex-column">
+<li class="nav-item mb-2">
+<a class="nav-link text-white" href="dashboard_admin.html">
+<i class="fas fa-tachometer-alt me-2"></i>Dashboard
+</a>
+</li>
+
+<li class="nav-item mb-2">
+<a class="nav-link text-white" href="produit.html">
+<i class="fas fa-boxes me-2"></i>Produits
+</a>
+</li>
+
+<li class="nav-item mb-2">
+<a class="nav-link text-white" href="prevision.html">
+<i class="fas fa-chart-line me-2"></i>Prévisions IA
+</a>
+</li>
+
+<li class="nav-item mb-2">
+<a class="nav-link text-white" href="rupture.html">
+<i class="fas fa-exclamation-triangle me-2"></i>Ruptures
+</a>
+</li>
+
+<li class="nav-item mb-2">
+<a class="nav-link text-white" href="commande.html">
+<i class="fas fa-shopping-cart me-2"></i>Commandes
+</a>
+</li>
+
+<li class="nav-item mb-2">
+<a class="nav-link text-white" href="fournis.html">
+<i class="fas fa-truck me-2"></i>Fournisseurs
+</a>
+</li>
+
+<li class="nav-item mb-2">
+<a class="nav-link text-white" href="rapport.html">
+<i class="fas fa-chart-pie me-2"></i>Rapports
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active bg-primary text-white" href="#">
+<i class="fas fa-cog me-2"></i>Paramètres
+</a>
+</li>
+</ul>
+</div>
+
+<!-- CONTENU PRINCIPAL -->
+<div class="flex-grow-1 p-4">
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+<h3>Paramètres</h3>
+
+<div class="d-flex align-items-center">
+
+<i class="fas fa-bell fa-lg me-4 position-relative">
+<span class="position-absolute top-0 start-100 translate-middle badge bg-danger">4</span>
+</i>
+
+<i class="fas fa-envelope fa-lg me-4 position-relative">
+<span class="position-absolute top-0 start-100 translate-middle badge bg-danger">2</span>
+</i>
+
+<div class="dropdown">
+<button class="btn btn-light dropdown-toggle" data-bs-toggle="dropdown">
+<img src="https://via.placeholder.com/35" class="rounded-circle">
+</button>
+
+<ul class="dropdown-menu dropdown-menu-end">
+<li><a class="dropdown-item" href="profil.html">Profil</a></li>
+<li><a class="dropdown-item" href="param.html">Paramètres</a></li>
+<li><hr class="dropdown-divider"></li>
+<li><a class="dropdown-item" href="index.html">Déconnexion</a></li>
+<li><a class="dropdown-item" href="dashboard_admin.html">Admin</a></li>
+
+</ul>
+</div>
+
+</div>
+</div>
+
+<!-- ONGLET -->
+<ul class="nav nav-tabs mb-4">
+<li class="nav-item">
+<button class="nav-link active" data-bs-toggle="tab" data-bs-target="#compte">Compte</button>
+</li>
+
+<li class="nav-item">
+<button class="nav-link" data-bs-toggle="tab" data-bs-target="#general">Général</button>
+</li>
+
+<li class="nav-item">
+<button class="nav-link" data-bs-toggle="tab" data-bs-target="#notifications">Notifications</button>
+</li>
+
+<li class="nav-item">
+<button class="nav-link" data-bs-toggle="tab" data-bs-target="#securite">Sécurité</button>
+</li>
+
+<li class="nav-item">
+<button class="nav-link" data-bs-toggle="tab" data-bs-target="#theme">Thème</button>
+</li>
+</ul>
+
+<div class="tab-content">
+
+<!-- COMPTE -->
+<div class="tab-pane fade show active" id="compte">
+<div class="card p-4">
+<form>
+<div class="mb-3">
+<label class="form-label">Nom complet</label>
+<input type="text" class="form-control" value="Admin User">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Email</label>
+<input type="email" class="form-control" value="admin@stock.com">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Mot de passe</label>
+<input type="password" class="form-control" placeholder="********">
+</div>
+
+<button class="btn btn-primary">Mettre à jour</button>
+</form>
+</div>
+</div>
+
+<!-- GENERAL -->
+<div class="tab-pane fade" id="general">
+<div class="card p-4">
+<form>
+<div class="mb-3">
+<label class="form-label">Langue</label>
+<select class="form-select">
+<option>Français</option>
+<option>Anglais</option>
+<option>Espagnol</option>
+</select>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Devise</label>
+<select class="form-select">
+<option>EUR</option>
+<option>USD</option>
+<option>FCFA</option>
+</select>
+</div>
+
+<div class="form-check form-switch mb-3">
+<input class="form-check-input" type="checkbox">
+<label class="form-check-label">Actualisation automatique</label>
+</div>
+
+<button class="btn btn-primary">Enregistrer</button>
+</form>
+</div>
+</div>
+
+<!-- NOTIFICATIONS -->
+<div class="tab-pane fade" id="notifications">
+<div class="card p-4">
+<form>
+<div class="form-check mb-2">
+<input class="form-check-input" type="checkbox" checked>
+<label class="form-check-label">Alertes rupture</label>
+</div>
+
+<div class="form-check mb-2">
+<input class="form-check-input" type="checkbox">
+<label class="form-check-label">Nouvelles commandes</label>
+</div>
+
+<button class="btn btn-primary mt-3">Mettre à jour</button>
+</form>
+</div>
+</div>
+
+<!-- SECURITE -->
+<div class="tab-pane fade" id="securite">
+<div class="card p-4">
+<form>
+<div class="mb-3">
+<label class="form-label">Nouveau mot de passe</label>
+<input type="password" class="form-control">
+</div>
+
+<div class="form-check form-switch mb-3">
+<input class="form-check-input" type="checkbox">
+<label class="form-check-label">Authentification 2FA</label>
+</div>
+
+<button class="btn btn-primary">Mettre à jour</button>
+</form>
+</div>
+</div>
+
+<!-- THEME -->
+<div class="tab-pane fade" id="theme">
+<div class="card p-4">
+<form>
+<div class="form-check">
+<input class="form-check-input" type="radio" name="theme" checked>
+<label class="form-check-label">Clair</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="theme">
+<label class="form-check-label">Sombre</label>
+</div>
+
+<button class="btn btn-primary mt-3">Appliquer</button>
+</form>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+</body>
+</html>

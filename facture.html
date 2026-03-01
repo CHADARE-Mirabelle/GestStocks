@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facture interactive</title></head>
+    <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./fontawesome-free-6.7.2-web/fontawesome-free-6.7.2-web/css/all.min.css">
+<body>
+
+
+
+
+
+
+<div class="container mb-5 py-5 ">
+
+  
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h3>Votre Facture</h3>
+   
+  </div>
+
+    <!-- FORMULAIRE CLIENT -->
+    <div class="card shadow-sm mb-4">
+        <div class="card-header bg-danger fw-bold">
+            Vos informations
+        </div>
+        <div class="card-body">
+            <form>
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label class="form-label">Nom complet</label>
+                        <input type="text" class="form-control" name="nom" placeholder="Jean Dupont" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" name="email" placeholder="jean@exemple.com" required>
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label">Adresse</label>
+                        <textarea class="form-control" name="adresse" rows="2" placeholder="Adresse complète" required></textarea>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- PRODUITS / SERVICES -->
+    <div class="card shadow-sm mb-4">
+        <div class="card-header bg-danger fw-bold">
+            Produits / Services
+        </div>
+        <div class="card-body">
+            <table class="table table-bordered">
+                <thead class="table-light">
+                    <tr>
+                        <th></th>
+                        <th>Description</th>
+                        <th>Quantité</th>
+                        <th>Prix Unitaire (FCFA)</th>
+                        <th>Total (FCFA)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td><input type="text" class="form-control" placeholder="Produit A"></td>
+                        <td><input type="number" class="form-control" value="1" min="1"></td>
+                        <td><input type="number" class="form-control" value="0" min="0"></td>
+                        <td><input type="number" class="form-control" value="0" readonly></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td><input type="text" class="form-control" placeholder="Produit B"></td>
+                        <td><input type="number" class="form-control" value="1" min="1"></td>
+                        <td><input type="number" class="form-control" value="0" min="0"></td>
+                        <td><input type="number" class="form-control" value="0" readonly></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- TOTALS -->
+    <div class="card shadow-sm mb-4">
+        <div class="card-body ">
+            <table class="table ">
+                <tbody>
+                    <tr>
+                        <th>Sous-total HT</th>
+                        <td><input type="number" class="form-control" value="0" readonly></td>
+                    </tr>
+                    <tr>
+                        <th>TVA 18%</th>
+                        <td><input type="number" class="form-control" value="0" readonly></td>
+                    </tr>
+                    <tr class="fw-bold fs-5 text-success">
+                        <th>Total TTC</th>
+                        <td><input type="number" class="form-control" value="0" readonly></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- BOUTONS -->
+    <div class="d-flex justify-content-end gap-2">
+        <button onclick="window.print();" class="btn btn-primary">Imprimer / Télécharger PDF</button>
+        <a href="index.html" class="btn btn-secondary">Retour à l'accueil</a>
+    </div>
+
+</div>
+
+    
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+</body>
+</html>

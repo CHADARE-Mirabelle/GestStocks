@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nouvelle Commande #BC-2026-001 | GestStocks</title>
+    <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./fontawesome-free-6.7.2-web/fontawesome-free-6.7.2-web/css/all.min.css">
+</head>
+
+<body class="bg-light">
+
+<!-- NAVBAR ROSE -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-danger bg-gradient sticky-top shadow">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">
+            <i class="fas fa-warehouse me-2"></i>GestStocks
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="produit.html">Produits</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="stock.html">Stocks</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active " href="commande.html">Commandes</a>
+                </li>
+        <li class="nav-item">
+            <a class="nav-link " href="service.html">Services</a>
+        </li>
+
+                 <li class="nav-item">
+                    <a class="nav-link  " href="contact.html">Contact</a>
+                </li>
+                 <li class="nav-item">
+                    <a class="nav-link " href="connexion.html">Connexion</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<section class="bg-info text-white py-5 mb-4 shadow-sm">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <h1 class="fw-bold">Bon de Commande BC-2026-001</h1>
+        <div class="d-flex flex-wrap gap-2 mt-3">
+          <span class="badge bg-warning text-dark">EN ATTENTE</span>
+          <span class="badge bg-light text-dark">23/02/2026</span>
+          <span class="badge bg-success">FixPro Bénin</span>
+        </div>
+        <div class="mt-4">
+          <!-- <h4 class="fw-bold">Total TTC : 1 168 500 FCFA</h4> -->
+        </div>
+      </div>
+      <div class="col-lg-6 text-center mt-4 mt-lg-0">
+        <img src="./fichiers/istockphoto-2.webp" class="img-fluid rounded shadow-lg" alt="Stock visserie entrepôt">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN CONTENT -->
+<div class="container mb-5">
+  <div class="row g-4">
+
+    <!-- TABLEAU DES ARTICLES -->
+    <div class="col-lg-8">
+      <div class="card shadow-sm">
+        <div class="card-header bg-white fw-bold">
+          Détail des articles
+        </div>
+        <div class="table-responsive">
+          <table class="table table-hover align-middle mb-0">
+            <thead class="table-light">
+              <tr>
+                <th>Qte</th>
+                <th>Réf</th>
+                <th>Article</th>
+                <th>PU HT</th>
+                <th>TVA</th>
+                <th>Total TTC</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><input type="number" class="form-control form-control-sm" value="450"></td>
+                <td><code>VP-M6X20</code></td>
+                <td>Visse M6x20 Premium</td>
+                <td>550 FCFA</td>
+                <td><span class="badge bg-success">18%</span></td>
+                <td class="fw-bold text-success">263 250 FCFA</td>
+                <td>
+                  <button class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#actionModal">
+                    <i class="fas fa-trash"></i>
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td><input type="number" class="form-control form-control-sm" value="200"></td>
+                <td><code>VP-M8X30</code></td>
+                <td>Visse M8x30 Galvanisée</td>
+                <td>780 FCFA</td>
+                <td><span class="badge bg-success">18%</span></td>
+                <td class="fw-bold text-success">183 480 FCFA</td>
+                <td>
+                  <button class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#actionModal">
+                    <i class="fas fa-trash"></i>
+                  </button>
+                </td>
+              </tr>
+              <tr class="table-warning">
+                <td><input type="number" class="form-control form-control-sm" value="1"></td>
+                <td><code>OUTIL-001</code></td>
+                <td>Pince multiprise 250mm</td>
+                <td>12 500 FCFA</td>
+                <td><span class="badge bg-success">18%</span></td>
+                <td class="fw-bold text-warning">14 750 FCFA</td>
+                <td>
+                  <button class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#actionModal">
+                    <i class="fas fa-trash"></i>
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card-footer bg-white text-end">
+          <button class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#addProductModal">
+            <i class="fas fa-plus me-2"></i>Ajouter article
+          </button>
+        </div>
+      </div>
+
+      <!-- ACTIONS -->
+      <div class="card shadow-sm mt-4 p-4 text-center">
+        <div class="row g-3">
+          <div class="col-md-3">
+          <a href="bon.html">  <button class="btn btn-danger w-100" data-bs-toggle="modal" data-bs-target="#actionModal">
+              Envoyer BC
+            </button></a>
+          </div>
+          <div class="col-md-3">
+            <button class="btn btn-outline-danger w-100" data-bs-toggle="modal" data-bs-target="#actionModal">
+              Imprimer
+            </button>
+          </div>
+          <div class="col-md-3">
+            <button class="btn btn-outline-primary w-100" data-bs-toggle="modal" data-bs-target="#actionModal">
+              Modifier
+            </button>
+          </div>
+          <div class="col-md-3">
+            <button class="btn btn-outline-secondary w-100" data-bs-toggle="modal" data-bs-target="#actionModal">
+              Annuler
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FORMULAIRE DE COMMANDE -->
+    <div class="col-lg-4">
+      <div class="card shadow-sm">
+        <div class="card-header bg-danger text-white fw-bold">
+          Formulaire de commande
+        </div>
+        <div class="card-body">
+          <form action="paiement.html" method="get">
+            <div class="mb-3">
+              <label class="form-label">Nom du client</label>
+              <input type="text" class="form-control" placeholder="Entrez le nom du client" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Adresse de livraison</label>
+              <textarea class="form-control" rows="2" placeholder="Entrez l'adresse" required></textarea>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Mode de paiement</label>
+              <select class="form-select" required>
+                <option value="">Choisir...</option>
+                <option>Espèces</option>
+                <option>Carte bancaire</option>
+                <option>Virement bancaire</option>
+                <option>Mobile Money</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Date de commande</label>
+              <input type="date" class="form-control" required>
+            </div>
+
+            <!-- BOUTONS -->
+            <div class="d-grid gap-2">
+              <button type="submit" class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#actionModal">
+                Valider commande
+              </button>
+              <a href="paiement.html" class="btn btn-success">Payer</a>
+            </div>
+          </form>
+        </div>
+      </div>
+      <a href="dashboard_commande.html" class="d-inline-block mt-3">
+        <button class="btn btn-danger btn-sm">Voir mon tableau de bord</button>
+      </a>
+    </div>
+
+  </div>
+</div>
+
+<!-- MODAL AJOUT PRODUIT = -->
+<div class="modal fade" id="addProductModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Ajouter un produit au panier</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label class="form-label">Référence</label>
+            <input type="text" class="form-control" placeholder="Ex: VP-M6X20">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Nom du produit</label>
+            <input type="text" class="form-control" placeholder="Ex: Visse M6x20 Premium">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Quantité</label>
+            <input type="number" class="form-control" placeholder="Ex: 100">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Prix unitaire HT</label>
+            <input type="text" class="form-control" placeholder="Ex: 550 FCFA">
+          </div>
+        </form>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Annuler</button>
+        <button type="button" class="btn btn-success" data-bs-dismiss="modal">Ajouter au panier</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- = MODAL ACTION  -->
+<div class="modal fade" id="actionModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Action</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body text-center">
+        <p>Réussi.</p>
+        <i class="fas fa-check-circle fa-3x text-success"></i>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">OK</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+ <!-- FOOTER -->
+    <footer class="text-white py-5 bg-danger" >
+    <div class="container">
+        <div class="row g-4 align-items-start">
+
+            <!-- Logo & Description -->
+            <div class="col-lg-4 col-md-6">
+                <div class="d-flex align-items-center mb-3">
+                    <i class="fas fa-warehouse text-warning fs-3 me-3"></i>
+                    <h4 class="fw-bold mb-0">StockIA Pro</h4>
+                </div>
+                <p class="text-light mb-0">
+                    Gestion intelligente des stocks par IA. 
+                    <strong>Prévision ruptures 95% précise.</strong> 
+                    Optimisez vos inventaires.
+                </p>
+            </div>
+
+            <!-- Produits -->
+            <div class="col-lg-2 col-md-6">
+                <h6 class="fw-bold text-warning mb-3">Produits</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-box me-2"></i>Gestion Stocks</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-brain me-2"></i>Prévision IA</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-truck me-2"></i>Commandes Auto</a></li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div class="col-lg-2 col-md-6">
+                <h6 class="fw-bold text-warning mb-3">Services</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-chart-line me-2"></i>Rapports IA</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-users me-2"></i>Multi-Rôles</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-file-export me-2"></i>Exports FCFA</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-headset me-2"></i>Support 24/7</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <h6 class="fw-bold text-warning mb-3">Réseaux sociaux</h6>
+                <div class="d-flex gap-4 fs-3">
+                    <a href="#" class="text-white">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="text-success">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="#" class="text-primary">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="text-info">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Bas du footer -->
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-2 mb-md-0">
+                <i class="fas fa-coins text-warning me-2"></i>
+                <strong>Tous prix en FCFA - Factures TVA incluses</strong>
+            </div>
+
+            <div class="col-md-6 text-md-end small">
+                &copy; 2026 StockIA Pro — Tous droits réservés.
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+  
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+</body>
+</html>

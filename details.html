@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StockMaster Pro - Détails Fournisseur</title>
+ <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="./fontawesome-free-6.7.2-web/fontawesome-free-6.7.2-web/css/all.min.css">
+</head>
+<body class="bg-light">
+
+
+<!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-danger sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="#"><i class="fas fa-warehouse me-2"></i>GestStocks</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="produit.html">Produits</a></li>
+          <li class="nav-item"><a class="nav-link" href="stock.html">Stocks</a></li>
+          <li class="nav-item"><a class="nav-link" href="commande.html">Commandes</a></li>
+            <li class="nav-item"><a class="nav-link" href="service.html">Services</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="connexion.html">Connexion</a></li>
+                  <li class="nav-item"><a class="nav-link " href="client.html">Clients</a></li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+<div class="container mt-4">
+  <!-- Topbar -->
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h3>Détails Fournisseur</h3>
+    <button class="btn btn-secondary" onclick="alert('Retour à la liste')">
+      <i class="fas fa-arrow-left me-2"></i>Retour à la liste
+    </button>
+  </div>
+
+  <!-- Fournisseur Info -->
+  <div class="card mb-4">
+    <div class="card-body">
+      <h4>Apple Distribution <span class="badge bg-primary">Premium</span></h4>
+      <p class="mb-1"><i class="fas fa-map-marker-alt me-2"></i> Bénin</p>
+      <p class="mb-1"><i class="fas fa-envelope me-2"></i>jean@apple.fr</p>
+      <p class="mb-1"><i class="fas fa-phone me-2"></i>+229 97 12 34 56</p>
+      <p class="mb-1"><i class="fas fa-globe me-2"></i>www.apple.com/fr</p>
+    </div>
+  </div>
+
+  <!-- Onglets -->
+  <ul class="nav nav-tabs mb-4" id="fournisseurTabs" role="tablist">
+    <li class="nav-item" role="presentation">
+      <button class="nav-link active" id="produits-tab" data-bs-toggle="tab" data-bs-target="#produits" type="button">Produits</button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="performance-tab" data-bs-toggle="tab" data-bs-target="#performance" type="button">Performance</button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="historique-tab" data-bs-toggle="tab" data-bs-target="#historique" type="button">Historique</button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="contact-tab" data-bs-toggle="tab" data-bs-target="#contact" type="button">Contact</button>
+    </li>
+  </ul>
+
+  <div class="tab-content" id="fournisseurTabsContent">
+    <!-- Produits -->
+    <div class="tab-pane fade show active" id="produits" role="tabpanel">
+      <div class="table-responsive">
+        <table class="table table-hover">
+          <thead>
+            <tr>
+              <th>Produit</th>
+              <th>Catégorie</th>
+              <th>Quantité disponible</th>
+              <th>Prix unitaire</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>iPhone 14</td>
+              <td>Smartphones</td>
+              <td>120</td>
+              <td>900 000 FCFA</td>
+            </tr>
+            <tr>
+              <td>iPad Air</td>
+              <td>Tablettes</td>
+              <td>80</td>
+              <td>600 000 FCFA</td>
+            </tr>
+            <tr>
+              <td>MacBook Pro</td>
+              <td>Ordinateurs</td>
+              <td>45</td>
+              <td>2 200 000 FCFA</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Performance -->
+    <div class="tab-pane fade" id="performance" role="tabpanel">
+      <div class="card p-4">
+        <h5>Performance générale</h5>
+        <p><strong>Note moyenne :</strong> 4.8 / 5</p>
+        <p><strong>Délai moyen de livraison :</strong> 2-3 jours</p>
+        <div class="mb-3">
+          <label class="form-label">Évaluer le fournisseur :</label>
+          <div>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star-half-alt text-warning"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Historique -->
+    <div class="tab-pane fade" id="historique" role="tabpanel">
+      <div class="table-responsive">
+        <table class="table table-striped">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Commande</th>
+              <th>Quantité</th>
+              <th>Statut</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2026-01-10</td>
+              <td>iPhone 14</td>
+              <td>50</td>
+              <td><span class="badge bg-success">Livré</span></td>
+            </tr>
+            <tr>
+              <td>2026-01-15</td>
+              <td>MacBook Pro</td>
+              <td>20</td>
+              <td><span class="badge bg-warning text-dark">En cours</span></td>
+            </tr>
+            <tr>
+              <td>2026-02-01</td>
+              <td>iPad Air</td>
+              <td>30</td>
+              <td><span class="badge bg-success">Livré</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="tab-pane fade" id="contact" role="tabpanel">
+      <div class="card p-4">
+        <h5>Personne de contact</h5>
+        <p><i class="fas fa-user me-2"></i>Koffi</p>
+        <p><i class="fas fa-envelope me-2"></i>jean@apple.fr</p>
+        <p><i class="fas fa-phone me-2"></i>+229 97 12 34 56</p>
+        <p><i class="fas fa-globe me-2"></i>www.apple.com/fr</p>
+        <p><i class="fas fa-map-marker-alt me-2"></i>Porto-Novo</p>
+        <div class="mt-3">
+          <a href="contact.html"><button class="btn btn-success me-2" onclick="alert('Contacter fournisseur')"><i class="fas fa-envelope me-1"></i>Contacter</button>
+</a>
+<a href="commande.html"><button class="btn btn-warning me-2" onclick="alert('Passer commande')"><i class="fas fa-shopping-cart me-1"></i>Passer commande</button>
+</a>
+<button class="btn btn-danger" onclick="alert('Fournisseur bloqué')"><i class="fas fa-ban me-1"></i>Bloquer fournisseur</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+    <footer class="text-white py-5 bg-danger" >
+    <div class="container">
+        <div class="row g-4 align-items-start">
+
+            <!-- Logo & Description -->
+            <div class="col-lg-4 col-md-6">
+                <div class="d-flex align-items-center mb-3">
+                    <i class="fas fa-warehouse text-warning fs-3 me-3"></i>
+                    <h4 class="fw-bold mb-0">StockIA Pro</h4>
+                </div>
+                <p class="text-light mb-0">
+                    Gestion intelligente des stocks par IA. 
+                    <strong>Prévision ruptures 95% précise.</strong> 
+                    Optimisez vos inventaires.
+                </p>
+            </div>
+
+            <!-- Produits -->
+            <div class="col-lg-2 col-md-6">
+                <h6 class="fw-bold text-warning mb-3">Produits</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-box me-2"></i>Gestion Stocks</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-brain me-2"></i>Prévision IA</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-truck me-2"></i>Commandes Auto</a></li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div class="col-lg-2 col-md-6">
+                <h6 class="fw-bold text-warning mb-3">Services</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-chart-line me-2"></i>Rapports IA</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-users me-2"></i>Multi-Rôles</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-file-export me-2"></i>Exports FCFA</a></li>
+                    <li><a href="#" class="text-light text-decoration-none d-block py-1"><i class="fas fa-headset me-2"></i>Support 24/7</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <h6 class="fw-bold text-warning mb-3">Réseaux sociaux</h6>
+                <div class="d-flex gap-4 fs-3">
+                    <a href="#" class="text-white">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="text-success">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="#" class="text-primary">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="text-info">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Bas du footer -->
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-2 mb-md-0">
+                <i class="fas fa-coins text-warning me-2"></i>
+                <strong>Tous prix en FCFA - Factures TVA incluses</strong>
+            </div>
+
+            <div class="col-md-6 text-md-end small">
+                &copy; 2026 StockIA Pro — Tous droits réservés.
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+</body>
+</html>

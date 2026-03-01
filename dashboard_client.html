@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Clients | GestStocks</title>
+  
+      <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./fontawesome-free-6.7.2-web/fontawesome-free-6.7.2-web/css/all.min.css">
+
+
+</head>
+<body class="bg-light">
+
+ <div class="d-flex">
+
+  <!-- Sidebar -->
+  <nav class="bg-dark text-white p-3 vh-105" style="width:250px;">
+    <h4><i class="fas fa-robot me-2"></i>DashClients</h4>
+    <ul class="nav flex-column mt-4">
+      <li class="nav-item"><a class="nav-link text-white" href="dashboard_admin.html"><i class="fas fa-tachometer-alt me-2"></i>Dashboard</a></li>
+      <li class="nav-item"><a class="nav-link text-white" href="produit.html"><i class="fas fa-boxes me-2"></i>Produits</a></li>
+      <li class="nav-item"><a class="nav-link text-white" href="commande.html"><i class="fas fa-shopping-cart me-2"></i>Commandes</a></li>
+      <li class="nav-item"><a class="nav-link active text-white" href="fournis.html"><i class="fas fa-truck me-2"></i>Fournisseurs</a></li>
+      <li class="nav-item"><a class="nav-link text-white" href="rapport.html"><i class="fas fa-chart-pie me-2"></i>Rapports</a></li>
+      <li class="nav-item"><a class="nav-link text-white" href="param.html"><i class="fas fa-cog me-2"></i>Paramètres</a></li>
+    </ul>
+  </nav>
+
+<!-- Dashboard Header -->
+<div class="container my-4">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h2 class="fw-bold text-danger"><i class="fas fa-tachometer-alt me-2"></i>Tableau de bord Clients</h2>
+    <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#addClientModal">
+      <i class="fas fa-plus me-1"></i> Ajouter Client
+    </button>
+  </div>
+
+  <!-- Statistiques -->
+  <div class="row g-4 mb-4">
+    <div class="col-md-3">
+      <div class="card text-white bg-primary h-100">
+        <div class="card-body">
+          <h6>Total Clients</h6>
+          <h3>124</h3>
+          <small>Nombre total</small>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card text-white bg-success h-100">
+        <div class="card-body">
+          <h6>Actifs</h6>
+          <h3>98</h3>
+          <small>Clients actifs</small>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card text-white bg-warning h-100">
+        <div class="card-body">
+          <h6>Inactifs</h6>
+          <h3>26</h3>
+          <small>Clients inactifs</small>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card text-white bg-info h-100">
+        <div class="card-body">
+          <h6>Total Commandes</h6>
+          <h3>1 256</h3>
+          <small>Commandes passées</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+ 
+ 
+<!-- FORMULAIRE DE RECHERCHE -->
+<form onsubmit="filterTable(event)">
+  <div class="input-group mb-3">
+    <input type="text" id="searchInput" class="form-control"
+           placeholder="Rechercher client par nom">
+    <button class="btn btn-primary" type="submit">
+      <i class="fas fa-search"></i> Rechercher
+    </button>
+  </div>
+</form>
+
+<div id="noResult" class="alert alert-danger d-none">
+  Aucun client trouvé.
+</div>
+
+
+
+  <!-- Tableau -->
+  <div class="card shadow-sm">
+    <div class="card-header">
+      <h5 class="mb-0">Liste des Clients</h5>
+    </div>
+    <div class="card-body p-0">
+      <div class="table-responsive">
+        <table class="table table-hover mb-0">
+          <thead class="table-light">
+            <tr>
+              <th></th>
+              <th>Nom</th>
+              <th>Entreprise</th>
+              <th>Email</th>
+              <th>Téléphone</th>
+              <th>Statut</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+
+            <!-- Clients multiples -->
+            <tr>
+              <td>1</td>
+              <td>Paul KOUADIO</td>
+              <td>Construction Bénin SARL</td>
+              <td>paul.k@example.com</td>
+              <td>+229 97 12 34 56</td>
+              <td><span class="badge bg-success">Actif</span></td>
+              <td>
+                <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#editModal">
+                  <i class="fas fa-edit"></i>
+                </button>
+                <button class="btn btn-sm btn-danger" data-bs-toggle="modal" data-bs-target="#deleteModal">
+                  <i class="fas fa-trash"></i>
+                </button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>2</td>
+              <td>Marie AGBE</td>
+              <td>BTP Akpakpa</td>
+              <td>marie.a@example.com</td>
+              <td>+229 95 23 45 67</td>
+              <td><span class="badge bg-warning">Inactif</span></td>
+              <td>
+                <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#editModal">
+                  <i class="fas fa-edit"></i>
+                </button>
+                <button class="btn btn-sm btn-danger" data-bs-toggle="modal" data-bs-target="#deleteModal">
+                  <i class="fas fa-trash"></i>
+                </button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>3</td>
+              <td>Jean DUPONT</td>
+              <td>Electro BJ</td>
+              <td>jean.d@example.com</td>
+              <td>+229 90 12 34 56</td>
+              <td><span class="badge bg-success">Actif</span></td>
+              <td>
+                <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#editModal">
+                  <i class="fas fa-edit"></i>
+                </button>
+                <button class="btn btn-sm btn-danger" data-bs-toggle="modal" data-bs-target="#deleteModal">
+                  <i class="fas fa-trash"></i>
+                </button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>4</td>
+              <td>Sylvie AHOUANVO</td>
+              <td>Transit Express</td>
+              <td>sylvie.a@example.com</td>
+              <td>+229 99 88 77 66</td>
+              <td><span class="badge bg-success">Actif</span></td>
+              <td>
+                <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#editModal">
+                  <i class="fas fa-edit"></i>
+                </button>
+                <button class="btn btn-sm btn-danger" data-bs-toggle="modal" data-bs-target="#deleteModal">
+                  <i class="fas fa-trash"></i>
+                </button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>5</td>
+              <td>Arnaud MENSAH</td>
+              <td>AgroPlus</td>
+              <td>arnaud.m@example.com</td>
+              <td>+229 96 11 22 33</td>
+              <td><span class="badge bg-warning">Inactif</span></td>
+              <td>
+                <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#editModal">
+                  <i class="fas fa-edit"></i>
+                </button>
+                <button class="btn btn-sm btn-danger" data-bs-toggle="modal" data-bs-target="#deleteModal">
+                  <i class="fas fa-trash"></i>
+                </button>
+              </td>
+            </tr>
+
+            <!-- Ajout de plusieurs autres lignes -->
+            <tr>
+              <td>6</td>
+              <td>Clarisse DOSSOU</td>
+              <td>Import Export BJ</td>
+              <td>clarisse.d@example.com</td>
+              <td>+229 91 22 33 44</td>
+              <td><span class="badge bg-success">Actif</span></td>
+              <td>
+                <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#editModal">
+                  <i class="fas fa-edit"></i>
+                </button>
+                <button class="btn btn-sm btn-danger" data-bs-toggle="modal" data-bs-target="#deleteModal">
+                  <i class="fas fa-trash"></i>
+                </button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>7</td>
+              <td>Kevin HOUNTONDJI</td>
+              <td>Tech Solutions</td>
+              <td>kevin.h@example.com</td>
+              <td>+229 94 55 66 77</td>
+              <td><span class="badge bg-success">Actif</span></td>
+              <td>
+                <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#editModal">
+                  <i class="fas fa-edit"></i>
+                </button>
+                <button class="btn btn-sm btn-danger" data-bs-toggle="modal" data-bs-target="#deleteModal">
+                  <i class="fas fa-trash"></i>
+                </button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>8</td>
+              <td>Nadine ADJAHO</td>
+              <td>Fashion Store</td>
+              <td>nadine.a@example.com</td>
+              <td>+229 92 44 55 66</td>
+              <td><span class="badge bg-warning">Inactif</span></td>
+              <td>
+                <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#editModal">
+                  <i class="fas fa-edit"></i>
+                </button>
+                <button class="btn btn-sm btn-danger" data-bs-toggle="modal" data-bs-target="#deleteModal">
+                  <i class="fas fa-trash"></i>
+                </button>
+              </td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Ajouter -->
+<div class="modal fade" id="addClientModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-success text-white">
+        <h5 class="modal-title">Ajouter Client</h5>
+        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <input class="form-control mb-2" placeholder="Nom">
+        <input class="form-control mb-2" placeholder="Entreprise">
+        <input class="form-control mb-2" placeholder="Email">
+        <input class="form-control mb-2" placeholder="Téléphone">
+        <select class="form-select">
+          <option>Actif</option>
+          <option>Inactif</option>
+        </select>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Annuler</button>
+        <button class="btn btn-success" data-bs-dismiss="modal">Enregistrer</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Modifier -->
+<div class="modal fade" id="editModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title">Modifier Client</h5>
+        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <input class="form-control mb-2" value="Nom du client">
+        <input class="form-control mb-2" value="Entreprise">
+        <input class="form-control mb-2" value="email@example.com">
+        <input class="form-control mb-2" value="+229">
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Annuler</button>
+        <button class="btn btn-primary" data-bs-dismiss="modal">Mettre à jour</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Supprimer -->
+<div class="modal fade" id="deleteModal">
+  <div class="modal-dialog modal-sm">
+    <div class="modal-content">
+      <div class="modal-header bg-danger text-white">
+        <h5 class="modal-title">Confirmation</h5>
+        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body text-center">
+        Voulez-vous vraiment supprimer ce client ?
+      </div>
+      <div class="modal-footer justify-content-center">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Annuler</button>
+        <button class="btn btn-danger" data-bs-dismiss="modal">Supprimer</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+
+
+ 
+</body>
+</html>

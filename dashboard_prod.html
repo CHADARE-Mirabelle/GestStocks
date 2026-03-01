@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard Produits</title>
+ <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="./fontawesome-free-6.7.2-web/fontawesome-free-6.7.2-web/css/all.min.css">
+</head>
+<body class="bg-light">
+
+<div class="container-fluid">
+  <div class="row">
+    <!-- Sidebar -->
+    <nav class="col-md-3 col-lg-2 d-md-block bg-danger text-white vh-105 shadow-sm">
+      <div class="position-sticky pt-4">
+        <h5 class="px-3 mb-4">Dashboard Produits</h5>
+        <ul class="nav flex-column">
+          <li class="nav-item mb-2">
+            <a class="nav-link active text-white fw-bold" href="produit.html"><i class="fas fa-box me-2"></i>Produits</a>
+          </li>
+          <li class="nav-item mb-2">
+            <a class="nav-link text-white" href="commande.html"><i class="fas fa-shopping-cart me-2"></i>Commandes</a>
+          </li>
+          <li class="nav-item mb-2">
+            <a class="nav-link text-white" href="client.html"><i class="fas fa-users me-2"></i>Clients</a>
+          </li>
+          <li class="nav-item mb-2">
+            <a class="nav-link text-white" href="param.html"><i class="fas fa-cogs me-2"></i>Paramètres</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Main content -->
+    <main class="col-md-9 ms-sm-auto col-lg-10 px-4 py-4">
+      <!-- Titre et bouton ajouter -->
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="fw-bold">Liste des produits</h2>
+        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#addProductModal">
+          <i class="fas fa-plus me-2"></i>Ajouter un produit
+        </button>
+      </div>
+
+      <!-- Tableau produits -->
+      <div class="table-responsive">
+        <table class="table table-hover align-middle">
+          <thead class="table-light">
+            <tr>
+              <th>ID</th>
+              <th>Produit</th>
+              <th>Catégorie</th>
+              <th>Prix</th>
+              <th>Stock</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>Vis M6x20 Premium</td><td>Quincaillerie</td><td>550 FCFA</td><td>127</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 1')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 1')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+            <tr><td>2</td><td>Vis M8x30 Galvanisée</td><td>Quincaillerie</td><td>780 FCFA</td><td>289</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 2')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 2')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+            <tr><td>3</td><td>Pince multiprise 250mm</td><td>Quincaillerie</td><td>12 500 FCFA</td><td>20</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 3')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 3')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+            <tr><td>4</td><td>Écrou M6</td><td>Quincaillerie</td><td>300 FCFA</td><td>500</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 4')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 4')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+            <tr><td>5</td><td>Câble électrique 2.5mm²</td><td>Électrique</td><td>1245 FCFA</td><td>1245</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 5')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 5')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+            <tr><td>6</td><td>Tournevis plat</td><td>Quincaillerie</td><td>2 500 FCFA</td><td>60</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 6')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 6')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+            <tr><td>7</td><td>Clé anglaise 20mm</td><td>Quincaillerie</td><td>8 500 FCFA</td><td>40</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 7')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 7')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+            <tr><td>8</td><td>Visseuse électrique</td><td>Quincaillerie</td><td>45 000 FCFA</td><td>15</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 8')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 8')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+            <tr><td>9</td><td>Écrou M8</td><td>Quincaillerie</td><td>400 FCFA</td><td>200</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 9')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 9')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+            <tr><td>10</td><td>Rondelle M6</td><td>Quincaillerie</td><td>100 FCFA</td><td>1000</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 10')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 10')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+            <tr><td>11</td><td>Clou 50mm</td><td>Quincaillerie</td><td>75 FCFA</td><td>5000</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 11')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 11')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+            <tr><td>12</td><td>Scie à métaux</td><td>Quincaillerie</td><td>3 500 FCFA</td><td>25</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 12')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 12')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+            <tr><td>13</td><td>Marteau</td><td>Quincaillerie</td><td>4 500 FCFA</td><td>30</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 13')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 13')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+            <tr><td>14</td><td>Perceuse filaire</td><td>Quincaillerie</td><td>25 000 FCFA</td><td>10</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 14')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 14')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+            <tr><td>15</td><td>Serre-joint 100mm</td><td>Quincaillerie</td><td>8 000 FCFA</td><td>12</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 15')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 15')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+            <tr><td>16</td><td>Ruban adhésif 50m</td><td>Quincaillerie</td><td>1 200 FCFA</td><td>80</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 16')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 16')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+            <tr><td>17</td><td>Clé plate 15mm</td><td>Quincaillerie</td><td>3 500 FCFA</td><td>35</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 17')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 17')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+            <tr><td>18</td><td>Pince coupante</td><td>Quincaillerie</td><td>4 800 FCFA</td><td>18</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 18')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 18')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+            <tr><td>19</td><td>Clou 75mm</td><td>Quincaillerie</td><td>120 FCFA</td><td>4000</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 19')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 19')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+            <tr><td>20</td><td>Écrou M10</td><td>Quincaillerie</td><td>600 FCFA</td><td>350</td>
+              <td>
+                <button class="btn btn-sm btn-primary" onclick="alert('Modifier produit 20')"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger" onclick="alert('Supprimer produit 20')"><i class="fas fa-trash"></i></button>
+              </td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- Modal Ajouter produit -->
+<div class="modal fade" id="addProductModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-success text-white">
+        <h5 class="modal-title"><i class="fas fa-plus-circle me-1"></i> Ajouter Produit</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-2"><input type="text" class="form-control" placeholder="Nom produit"></div>
+          <div class="mb-2"><input type="text" class="form-control" placeholder="Catégorie"></div>
+          <div class="mb-2"><input type="number" class="form-control" placeholder="Prix"></div>
+          <div class="mb-2"><input type="number" class="form-control" placeholder="Stock"></div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Annuler</button>
+        <button class="btn btn-success" data-bs-dismiss="modal" onclick="alert('Produit ajouté')">Ajouter</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+</body>
+</html>

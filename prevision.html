@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stock Prévisions IA</title>
+<link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./fontawesome-free-6.7.2-web/fontawesome-free-6.7.2-web/css/all.min.css">
+</head>
+
+<body>
+
+<div class="d-flex">
+
+<!-- SIDEBAR -->
+<div class="bg-dark text-white p-3 vh-100" style="width:250px;">
+<h4 class="mb-4"><i class="fas fa-robot me-2"></i>Tableau de bord</h4>
+
+<ul class="nav nav-pills flex-column">
+<li class="nav-item mb-2">
+<a class="nav-link text-white" href="dashboard_admin.html">
+<i class="fas fa-tachometer-alt me-2"></i>Dashboard
+</a>
+</li>
+
+<li class="nav-item mb-2">
+<a class="nav-link text-white" href="produit.html">
+<i class="fas fa-boxes me-2"></i>Produits
+</a>
+</li>
+
+<li class="nav-item mb-2">
+<a class="nav-link active bg-primary text-white" href="prevision.html">
+<i class="fas fa-chart-line me-2"></i>Prévisions IA
+</a>
+</li>
+
+<li class="nav-item mb-2">
+<a class="nav-link text-white" href="rupture.html">
+<i class="fas fa-exclamation-triangle me-2"></i>Ruptures
+</a>
+</li>
+
+<li class="nav-item mb-2">
+<a class="nav-link text-white" href="commande.html">
+<i class="fas fa-shopping-cart me-2"></i>Commandes
+</a>
+</li>
+
+<li class="nav-item mb-2">
+<a class="nav-link text-white" href="fournis.html">
+<i class="fas fa-truck me-2"></i>Fournisseurs
+</a>
+</li>
+
+<li class="nav-item mb-2">
+<a class="nav-link text-white" href="rapport.html">
+<i class="fas fa-chart-pie me-2"></i>Rapports
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link text-white" href="param.html">
+<i class="fas fa-cog me-2"></i>Paramètres
+</a>
+</li>
+</ul>
+</div>
+
+<!-- CONTENU PRINCIPAL -->
+<div class="flex-grow-1 p-4">
+
+<!-- HEADER -->
+<div class="d-flex justify-content-between align-items-center mb-4">
+<h3>Prévisions de stock</h3>
+
+<div class="d-flex align-items-center">
+
+<i class="fas fa-bell fa-lg me-4 position-relative">
+<span class="position-absolute top-0 start-100 translate-middle badge bg-danger">4</span>
+</i>
+
+<i class="fas fa-envelope fa-lg me-4 position-relative">
+<span class="position-absolute top-0 start-100 translate-middle badge bg-danger">2</span>
+</i>
+
+<div class="dropdown">
+<button class="btn btn-light dropdown-toggle" data-bs-toggle="dropdown">
+  
+</button>
+
+<ul class="dropdown-menu dropdown-menu-end">
+<li><a class="dropdown-item" href="profil.html">Profil</a></li>
+<li><a class="dropdown-item" href="param.html">Paramètres</a></li>
+<li><hr class="dropdown-divider"></li>
+<li><a class="dropdown-item" href="index.html">Déconnexion</a></li>
+<li><a class="dropdown-item" href="dashboard_admin.html">Admin</a></li>
+
+</ul>
+</div>
+
+</div>
+</div>
+
+<!-- ALERTE IA -->
+<div class="alert alert-warning d-flex align-items-center mb-4">
+<i class="fas fa-exclamation-triangle me-2"></i>
+5 produits risquent d'être en rupture dans les 7 prochains jours !
+</div>
+
+<!-- STATISTIQUES SIMPLIFIÉES -->
+<div class="row mb-4">
+
+<div class="col-md-4">
+<div class="card text-center p-3">
+<h6>Produits à risque élevé</h6>
+<h3 class="text-danger">3</h3>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card text-center p-3">
+<h6>Produits à risque moyen</h6>
+<h3 class="text-warning">1</h3>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card text-center p-3">
+<h6>Produits stables</h6>
+<h3 class="text-success">1</h3>
+</div>
+</div>
+
+</div>
+
+<!-- TABLEAU -->
+<div class="card">
+<div class="card-header">
+<strong>Détails des prévisions</strong>
+</div>
+
+<div class="card-body table-responsive">
+<table class="table table-hover align-middle">
+
+<thead class="table-light">
+<tr>
+<th>Produit</th>
+<th>Stock actuel</th>
+<th>Prévision 7 jours</th>
+<th>Prévision 30 jours</th>
+<th>Risque</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>iPhone 15</td>
+<td>120</td>
+<td>90</td>
+<td>50</td>
+<td><span class="badge bg-danger">Élevé</span></td>
+<td><button class="btn btn-sm btn-outline-primary">Commander</button></td>
+</tr>
+
+<tr>
+<td>Galaxy S23</td>
+<td>200</td>
+<td>180</td>
+<td>150</td>
+<td><span class="badge bg-warning">Moyen</span></td>
+<td><button class="btn btn-sm btn-outline-primary" onclick="alert('Commande éffectuée')">Commander</button></td>
+</tr>
+
+<tr>
+<td>PC Portable ASUS</td>
+<td>75</td>
+<td>60</td>
+<td>40</td>
+<td><span class="badge bg-danger">Élevé</span></td>
+<td><button class="btn btn-sm btn-outline-primary" onclick="alert('Commande éffectuée')">Commander</button></td>
+</tr>
+
+<tr>
+<td>SSD 1TB</td>
+<td>150</td>
+<td>120</td>
+<td>100</td>
+<td><span class="badge bg-success">Faible</span></td>
+<td><button class="btn btn-sm btn-outline-primary"onclick="alert('Commande éffectuée')">Commander</button></td>
+</tr>
+
+</tbody>
+</table>
+</div>
+</div>
+
+</div>
+</div>
+
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+</body>
+</html>
